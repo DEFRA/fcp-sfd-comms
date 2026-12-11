@@ -16,7 +16,7 @@ This is a Node.js communications service for the Single Front Door (SFD) platfor
 - **Linting:** `npm run lint` (uses `neostandard`)
 
 ### Running the Application
-- **Local development (with watch/debug):** `npm run start:watch`
+- **Local development (with watch/debug):** `npm run start:watch` uses `127.0.0.1:9229`; `npm run docker:debug` publishes `127.0.0.1:9229:9229`
 - **Production:** `npm start` or Docker: `docker compose up -d`
 - **Build Docker image:** `docker compose build`
 
